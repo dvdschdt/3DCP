@@ -39,7 +39,7 @@ if __name__ == "__main__":
     from pathlib import Path
 
     # Setup-Pfad
-    setup_path = f"{Path(__file__).parent / "setup.json"}"
+    setup_path = f"{Path(__file__).parent / 'setup.json'}"
 
     # Lade Settings
     settings = load_settings(setup_path)

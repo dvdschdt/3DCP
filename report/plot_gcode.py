@@ -178,3 +178,4 @@ def plot_gcode(
 
     plotter.screenshot(image_path)
     plotter.close()
+

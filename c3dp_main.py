@@ -94,7 +94,7 @@ def main():
     directory_settings = settings["Directory"]
 
     INPUT_DIRECTORY_STL = directory_settings["input_directory"]["value"]
-    INPUT_FILE_STL = f"{directory_settings["input_name"]["value"]}.stl"
+    INPUT_FILE_STL = f"{directory_settings['input_name']['value']}.stl"
 
     # Program gets aborted if input directory or input file doesn't exist
     if not os.path.isdir(INPUT_DIRECTORY_STL):

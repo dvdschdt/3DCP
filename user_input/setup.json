@@ -18,12 +18,12 @@
             },
             "output_directory": {
                 "description": "Base directory for storing output files (will be created if not already available)",
-                "value": "C:\\Users\\ge25pat\\OneDrive - TUM\\PHD\\3DCP\\3d_files",
+                "value": "C:\\Users\\ge25pat\\OneDrive - TUM\\PHD\\3DCP\\src_files",
                 "type": "str"
             },
             "output_name": {
                 "description": "Name of the output folder and files as well as .src top line",
-                "value": "Test_M",
+                "value": "Test_Mo",
                 "type": "str"
             }
         },
@@ -242,7 +242,7 @@
             },
             "filament_diameter": {
                 "description": "diameter of filament in [mm]",
-                "value": 25,
+                "value": 22,
                 "type": "float"
             },
             "linetype_flow": {
@@ -266,23 +266,19 @@
             },
             "cura_printer_config_file_path": {
                 "description": "Path to the printer.def.json file containing slicer arguments regarding the printer; given with file type (.json); Store printer.def.json in the same folder as extruder.def.json",
-                "value": "C:\\Users\\daves\\OneDrive\\Bauingenieurwesen\\Masterarbeit\\Python\\Slicer\\Cura\\Iteration 2\\TUM_C3DP_fdmprinter.def.json",
+                "value": "C:\\Users\\ge25pat\\OneDrive - TUM\\PHD\\3DCP\\Programmierung\\Master-Thesis\\user_input\\printer.def.json",
                 "type": "str"
             },
             "cura_arguments": {
                 "description": "Additional arguments to quickly change the settings for CURA slicing. These overwrite the values in the printer and extruder config data",
                 "value": {
-                    "layer_height_0": "15",
-                    "layer_height": "15",
-                    "mesh_position_x": "0",
-                    "min_wall_line_width": "25",
-                    "retraction_enable": "true"
+                    "layer_height_0": "15"
                 },
                 "type": "dict[str,str]"
             },
             "cura_scaling": {
                 "description": "Sets scaling (s) and rotation (r) values for X,Y and Z axis in [%] and [deg] relativ to printbed origin",
-                "value": {"sX": 100, "sY": 100, "sZ": 100, "rX": 0, "rY": 0, "rZ": 90},
+                "value": {"sX": 100, "sY": 100, "sZ": 100, "rX": 0, "rY": 0, "rZ": 0},
                 "type": "dict[str,float]"
             },
             "cura_line_types_dict": {
