@@ -150,7 +150,7 @@ def krl_format(
                     layer_blocks.append(current_block)
                     current_block = []
 
-            if split_layers and idx != 0:
+            if split_layers:
                 current_block = [f"DEF {project_name}_{len(layer_blocks):03d} ()"]
 
             line_buffer.extend(start_layer(current_layer))

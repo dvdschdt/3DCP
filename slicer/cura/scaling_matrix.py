@@ -18,9 +18,9 @@ def compute_scaling_and_rotation_matrix(scaling_input: Dict[str, float]) -> str:
     sx = scaling_input.get("sX", 100) / 100  # Default scaling is 1.0 (no scaling)
     sy = scaling_input.get("sY", 100) / 100
     sz = scaling_input.get("sZ", 100) / 100
-    rx = np.radians(scaling_input.get("rX", 0.0))  # Convert degrees to radians
-    ry = np.radians(scaling_input.get("rY", 0.0))
-    rz = np.radians(scaling_input.get("rZ", 0.0))
+    rx = scaling_input.get("rX", 0.0) #
+    ry = scaling_input.get("rY", 0.0)
+    rz = scaling_input.get("rZ", 0.0)
 
     # Calculation of Rotation Matrix
     rotation_matrix = math.Rotation.from_euler_angles(rx, ry, rz, order="ZYX")
